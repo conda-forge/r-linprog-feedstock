@@ -3,7 +3,7 @@
 
 package:
   name: r-linprog
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8e5d38217b95795f1af715fd4283d35c74158f4ba6418636e981f7d6636a43e0
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
